@@ -1,0 +1,63 @@
+name: Build HomeRoll IPA (zh-Hant + ja + Immich Icon)
+
+on:
+  push:
+    branches:
+      - feat/i18n-zh-hant-ja
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-ios-ipa:
+    runs-on: macos-26
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen and check Xcode
+        run: |
+          ls -d /Applications/Xcode*.app || true
+          xcodebuild -version
+          brew install xcodegen
+
+      - name: Build unsigned IPA via build-ipa.sh
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/homeroll-build
+          cp -R "$PWD" /tmp/homeroll-build
+          cd /tmp/homeroll-build
+          chmod +x build-ipa.sh
+          ./build-ipa.sh --local-sign
+
+          VERSION=$(grep 'MARKETING_VERSION:' project.yml | awk '{print $2}' | tr -d '"')
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+
+          mkdir -p "$GITHUB_WORKSPACE/dist"
+          cp build-ipa/HomeRoll.ipa "$GITHUB_WORKSPACE/dist/HomeRoll-${VERSION}-zh-ja.ipa"
+          cp build-ipa/HomeRoll.ipa "$GITHUB_WORKSPACE/dist/HomeRoll.ipa"
+          ls -lh "$GITHUB_WORKSPACE/dist/"
+
+      - name: Upload IPA Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HomeRoll-ios-zh-ja-ipa
+          path: dist/*.ipa
+
+      - name: Publish to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          TAG="custom-i18n-latest"
+          NOTES="HomeRoll ${VERSION} custom unsigned IPA with Traditional Chinese (zh-Hant), Japanese (ja), and official Immich app icon. Install with SideStore or AltStore."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/*.ipa --clobber
+            gh release edit "$TAG" --notes "$NOTES" --title "HomeRoll ${VERSION} (zh-Hant / ja / Immich Icon)"
+          else
+            gh release create "$TAG" dist/*.ipa \
+              --title "HomeRoll ${VERSION} (zh-Hant / ja / Immich Icon)" \
+              --notes "$NOTES"
+          fi
