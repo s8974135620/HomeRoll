@@ -1,51 +1,71 @@
 {
-  "sourceLanguage" : "de",
-  "strings" : {
-    "Suche in ${applicationName}" : {
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "de" : {
-          "stringSet" : {
-            "state" : "new",
-            "values" : [
+  "sourceLanguage": "de",
+  "strings": {
+    "Suche in ${applicationName}": {
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "de": {
+          "stringSet": {
+            "state": "new",
+            "values": [
               "Suche in ${applicationName}",
               "${applicationName} durchsuchen",
               "Fotos suchen in ${applicationName}"
             ]
           }
         },
-        "en" : {
-          "stringSet" : {
-            "state" : "translated",
-            "values" : [
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
               "Search in ${applicationName}",
               "Search ${applicationName}",
               "Search photos in ${applicationName}"
             ]
           }
         },
-        "ru" : {
-          "stringSet" : {
-            "state" : "translated",
-            "values" : [
+        "ru": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
               "Поиск в ${applicationName}",
               "Найти в ${applicationName}",
               "Найти фото в ${applicationName}"
             ]
           }
         },
-        "pt" : {
-          "stringSet" : {
-            "state" : "translated",
-            "values" : [
+        "pt": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
               "Procurar em ${applicationName}",
               "Procurar ${applicationName}",
               "Procurar fotos em ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hant": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "在 ${applicationName} 中搜尋",
+              "搜尋 ${applicationName}",
+              "在 ${applicationName} 中搜尋照片"
+            ]
+          }
+        },
+        "ja": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "${applicationName}で検索",
+              "${applicationName}を検索",
+              "${applicationName}で写真を検索"
             ]
           }
         }
       }
     }
   },
-  "version" : "1.1"
+  "version": "1.1"
 }

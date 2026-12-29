@@ -1,186 +1,258 @@
 {
-  "sourceLanguage" : "de",
-  "strings" : {
-    "CFBundleDisplayName" : {
-      "comment" : "Bundle display name",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "HomeRoll"
+  "sourceLanguage": "de",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "Bundle display name",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "HomeRoll"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HomeRoll"
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HomeRoll"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HomeRoll"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HomeRoll"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HomeRoll"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HomeRoll"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HomeRoll"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HomeRoll"
           }
         }
       }
     },
-    "CFBundleName" : {
-      "comment" : "Bundle name",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "HomeRoll"
+    "CFBundleName": {
+      "comment": "Bundle name",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "HomeRoll"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HomeRoll"
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HomeRoll"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HomeRoll"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HomeRoll"
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HomeRoll"
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HomeRoll"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HomeRoll"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HomeRoll"
           }
         }
       }
     },
-    "NSFaceIDUsageDescription" : {
-      "comment" : "Privacy - Face ID Usage Description",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Damit „Ausgeblendet“ und „Zuletzt gelöscht“ nur du öffnen kannst."
+    "NSFaceIDUsageDescription": {
+      "comment": "Privacy - Face ID Usage Description",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Damit „Ausgeblendet“ und „Zuletzt gelöscht“ nur du öffnen kannst."
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "So only you can open “Hidden” and “Recently Deleted”."
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "So only you can open “Hidden” and “Recently Deleted”."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Чтобы только вы могли открывать альбомы «Скрытые» и «Недавно удалённые»."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы только вы могли открывать альбомы «Скрытые» и «Недавно удалённые»."
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Para que apenas você consiga abrir “Ocultos” e “Eliminados Recentemente”."
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para que apenas você consiga abrir “Ocultos” e “Eliminados Recentemente”."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只有您能打開「已隱藏」和「最近刪除」。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「非表示」と「最近削除した項目」を自分だけが開けるようにします。"
           }
         }
       }
     },
-    "NSLocalNetworkUsageDescription" : {
-      "comment" : "Privacy - Local Network Usage Description",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Verbindung zu deinem Fotoserver im Heimnetz."
+    "NSLocalNetworkUsageDescription": {
+      "comment": "Privacy - Local Network Usage Description",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Verbindung zu deinem Fotoserver im Heimnetz."
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Connection to your photo server on the home network."
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection to your photo server on the home network."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Для подключения к вашему фотосерверу в домашней сети."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для подключения к вашему фотосерверу в домашней сети."
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ligação ao seu servidor multimédia na sua rede doméstica."
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ligação ao seu servidor multimédia na sua rede doméstica."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "連線至家庭網路上的照片伺服器。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホームネットワーク上の写真サーバーに接続します。"
           }
         }
       }
     },
-    "NSPhotoLibraryAddUsageDescription" : {
-      "comment" : "Privacy - Photo Library Additions Usage Description",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Damit Fotos vom Server auf dem iPhone gespeichert werden können."
+    "NSPhotoLibraryAddUsageDescription": {
+      "comment": "Privacy - Photo Library Additions Usage Description",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Damit Fotos vom Server auf dem iPhone gespeichert werden können."
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "So photos from your server can be saved to the iPhone."
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "So photos from your server can be saved to the iPhone."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Чтобы сохранять фото с сервера на iPhone."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы сохранять фото с сервера на iPhone."
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Para que as fotos do seu servidor possam ser guardadas no iPhone."
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para que as fotos do seu servidor possam ser guardadas no iPhone."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讓伺服器上的照片可以儲存到 iPhone。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サーバー上の写真を iPhone に保存できるようにします。"
           }
         }
       }
     },
-    "NSPhotoLibraryUsageDescription" : {
-      "comment" : "Privacy - Photo Library Usage Description",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Damit deine Fotos auf deinem eigenen Server gesichert werden."
+    "NSPhotoLibraryUsageDescription": {
+      "comment": "Privacy - Photo Library Usage Description",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Damit deine Fotos auf deinem eigenen Server gesichert werden."
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "So your photos can be backed up to your own server."
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "So your photos can be backed up to your own server."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Чтобы создавать резервные копии ваших фото на вашем сервере."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы создавать резервные копии ваших фото на вашем сервере."
           }
         },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Para que as suas fotos possam ser guardadas no seu servidor."
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para que as suas fotos possam ser guardadas no seu servidor."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讓您的照片可以備份到自己的伺服器。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写真を自分のサーバーにバックアップできるようにします。"
           }
         }
       }
     }
   },
-  "version" : "1.1"
+  "version": "1.1"
 }

@@ -1,86 +1,146 @@
 {
-  "sourceLanguage" : "de",
-  "strings" : {
-    "Ausgewählte Fotos" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Featured Photos"
+  "sourceLanguage": "de",
+  "strings": {
+    "Ausgewählte Fotos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Featured Photos"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Подборка фото"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подборка фото"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精選照片"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "おすすめの写真"
           }
         }
       }
     },
-    "Erinnerungen wie „Heute vor 2 Jahren“ aus deiner Mediathek." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Memories like “2 Years Ago Today” from your library."
+    "Erinnerungen wie „Heute vor 2 Jahren“ aus deiner Mediathek.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories like “2 Years Ago Today” from your library."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Воспоминания из вашей медиатеки, например «В этот день 2 года назад»."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Воспоминания из вашей медиатеки, например «В этот день 2 года назад»."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來自你圖庫的回憶，例如「2 年前的今天」。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライブラリにある「2年前の今日」のようなメモリー。"
           }
         }
       }
     },
-    "Jede Stunde ein anderes deiner Lieblingsfotos." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A different favorite photo every hour."
+    "Jede Stunde ein anderes deiner Lieblingsfotos.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A different favorite photo every hour."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Каждый час — другое любимое фото."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каждый час — другое любимое фото."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每小時顯示不同的喜好項目照片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1時間ごとに別のお気に入りの写真を表示します。"
           }
         }
       }
     },
-    "Öffne die Fotos-App, damit hier Bilder erscheinen." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open HomeRoll so pictures appear here."
+    "Öffne die Fotos-App, damit hier Bilder erscheinen.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open HomeRoll so pictures appear here."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Откройте HomeRoll, чтобы здесь появились фото."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откройте HomeRoll, чтобы здесь появились фото."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟 HomeRoll 以在此處顯示照片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ここに写真を表示するには、HomeRollを開いてください。"
           }
         }
       }
     },
-    "Rückblicke" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Memories"
+    "Rückblicke": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Воспоминания"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Воспоминания"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回憶"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メモリー"
           }
         }
       }
     }
   },
-  "version" : "1.1"
+  "version": "1.1"
 }
